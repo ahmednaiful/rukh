@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RUKH | Syrian Currency Art</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0f0f0f;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: #111;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(to bottom, #111, #000);
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #aaa;
+    max-width: 600px;
+    margin: auto;
+}
+
+.btn {
+    margin-top: 30px;
+    padding: 12px 30px;
+    background: white;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+    font-weight: bold;
+}
+
+.products {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.product {
+    background: #181818;
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+}
+
+.product img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.product h3 {
+    margin: 15px 0 10px;
+}
+
+.price {
+    color: #ccc;
+}
+
+footer {
+    padding: 30px;
+    text-align: center;
+    background: #111;
+    color: #777;
+    margin-top: 60px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">RUKH</div>
+<nav>
+<a href="#products">Shop</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>عملة سورية بإطار فني</h1>
+<p>
+قطع فنية فريدة تحتوي على عملة سورية أصلية داخل إطار عصري أنيق.
+Unique framed Syrian currency pieces designed as modern artistic décor.
+</p>
+<a href="#products" class="btn">تسوق الآن | Shop Now</a>
+</section>
+
+<section class="products" id="products">
+<h2>منتجاتنا | Our Products</h2>
+
+<div class="product-grid">
+
+<div class="product">
+<img src="https://via.placeholder.com/300x300" alt="Product">
+<h3>عملة 500 ليرة بإطار</h3>
+<p class="price">$25</p>
+</div>
+
+<div class="product">
+<img src="https://via.placeholder.com/300x300" alt="Product">
+<h3>عملة 1000 ليرة بإطار</h3>
+<p class="price">$35</p>
+</div>
+
+<div class="product">
+<img src="https://via.placeholder.com/300x300" alt="Product">
+<h3>نسخة فاخرة خاصة</h3>
+<p class="price">$60</p>
+</div>
+
+</div>
+</section>
+
+<footer id="contact">
+<p>© 2026 RUKH - Syrian Currency Art</p>
+<p>Instagram: @rukh.art</p>
+</footer>
+
+</body>
+</html>
